@@ -34,11 +34,14 @@ wheels/
 *.egg
 MANIFEST
 
-# Database files
+# Database files (SQLite - no longer used)
 *.db
 *.sqlite
 *.sqlite3
-countries.db
+
+# Redis persistence files
+dump.rdb
+appendonly.aof
 
 # IDE files
 .vscode/
